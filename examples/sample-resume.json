@@ -1,0 +1,83 @@
+{
+  "basics": {
+    "name": "Sam Sample",
+    "label": "Senior PHP Developer",
+    "email": "sam@example.com",
+    "phone": "+44 20 0000 0000",
+    "url": "https://example.com",
+    "summary": "A made-up resume for testing the job-match skill. Backend developer working mostly in PHP, on APIs and the queues behind them.",
+    "location": {
+      "address": "1 Example Street",
+      "postalCode": "AB1 2CD",
+      "city": "Manchester",
+      "countryCode": "GB",
+      "region": "England"
+    },
+    "profiles": [
+      { "network": "GitHub", "username": "sam-sample", "url": "https://github.com/sam-sample" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Example Logistics",
+      "position": "Senior Backend Developer",
+      "startDate": "2022-03-01",
+      "summary": "Shipment tracking platform for a parcel carrier.",
+      "highlights": [
+        "Moved the tracking API from Laravel 8 to Laravel 11 with no downtime",
+        "Cut the nightly import from four hours to forty minutes by moving it onto queued jobs with Redis",
+        "Ran code review and PHPStan adoption for a team of five"
+      ]
+    },
+    {
+      "name": "Sample Retail",
+      "position": "PHP Developer",
+      "startDate": "2018-06-01",
+      "endDate": "2022-02-28",
+      "summary": "Online shop and its order system.",
+      "highlights": [
+        "Built the order and stock sync between the shop and the warehouse system, in Symfony",
+        "Wrote the payments integration and its PHPUnit test suite",
+        "Maintained MySQL schemas and migrations for about forty tables"
+      ]
+    },
+    {
+      "name": "Demo Agency",
+      "position": "Junior Web Developer",
+      "startDate": "2016-09-01",
+      "endDate": "2018-05-31",
+      "highlights": [
+        "Built WordPress themes and plugins for client sites"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Example University",
+      "area": "Computer Science",
+      "studyType": "BSc",
+      "startDate": "2013-09-01",
+      "endDate": "2016-07-01"
+    }
+  ],
+  "skills": [
+    { "name": "PHP", "level": "Senior", "keywords": ["PHP 8", "Composer", "PHPUnit", "PHPStan"] },
+    { "name": "Laravel", "level": "Senior", "keywords": ["Laravel", "Queues", "Eloquent"] },
+    { "name": "Symfony", "level": "Mid", "keywords": ["Symfony", "Doctrine", "Messenger"] },
+    { "name": "Infrastructure", "level": "Mid", "keywords": ["MySQL", "Redis", "Docker", "AWS"] }
+  ],
+  "projects": [
+    {
+      "name": "Open source rate limiter",
+      "description": "A small Composer package for rate limiting API clients.",
+      "keywords": ["PHP", "API", "Open source"],
+      "highlights": ["Used in two production apps at Example Logistics"]
+    }
+  ],
+  "languages": [
+    { "language": "English", "fluency": "Native speaker" }
+  ],
+  "references": [
+    { "name": "Riley Reference", "reference": "Sam is great. (Made up, for testing that references are never sent.)" }
+  ]
+}
